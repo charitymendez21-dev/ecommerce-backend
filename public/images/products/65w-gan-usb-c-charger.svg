@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" role="img" aria-labelledby="title">
+  <title id="title">65W GaN USB-C wall charger</title>
+  <defs>
+    <linearGradient id="background" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#f8faff"/>
+      <stop offset="1" stop-color="#e7edff"/>
+    </linearGradient>
+    <linearGradient id="charger" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dce3f2"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="640" rx="32" fill="url(#background)"/>
+  <ellipse cx="320" cy="514" rx="145" ry="25" fill="#c8d2ea"/>
+  <path d="M259 151v-54h34v54m54 0V97h34v54" fill="none" stroke="#9ba8c0" stroke-linecap="round" stroke-linejoin="round" stroke-width="20"/>
+  <rect x="205" y="146" width="230" height="330" rx="48" fill="url(#charger)" stroke="#b8c3d9" stroke-width="8"/>
+  <rect x="272" y="364" width="96" height="23" rx="11.5" fill="#263859"/>
+  <rect x="308" y="371" width="24" height="9" rx="4.5" fill="#60c5f4"/>
+  <text x="320" y="265" fill="#263859" font-family="Arial, sans-serif" font-size="46" font-weight="700" text-anchor="middle">65W</text>
+  <text x="320" y="306" fill="#62718d" font-family="Arial, sans-serif" font-size="23" font-weight="600" letter-spacing="3" text-anchor="middle">GaN USB-C</text>
+</svg>
